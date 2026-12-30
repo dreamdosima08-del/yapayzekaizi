@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/svg+xml" href="logo.svg">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bu Video Yapay Zeka mı? Ücretsiz Video Kontrolü | YapayZekaİzi</title>
+<meta name="description" content="Şüpheli videoyu seçin, telefonunuzda karelere ayıralım, yapay zeka izi var mı bakalım. Video hiçbir yere yüklenmez. Sahte görüntüyle şantaj veya dolandırıcılıkta ne yapmalı, adım adım.">
+<link rel="canonical" href="https://yapayzekaizi.com/video.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Bu video yapay zeka mı?">
+<meta property="og:description" content="Şüpheli videoyu telefonunuzdan çıkmadan karelere ayırın, yapay zeka izi var mı bakın.">
+<meta property="og:url" content="https://yapayzekaizi.com/video.html">
+<meta property="og:image" content="https://yapayzekaizi.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "name": "YapayZekaİzi Video Analizi",
+   "url": "https://yapayzekaizi.com/video.html",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Web",
+   "inLanguage": "tr-TR",
+   "description": "Videodaki yapay zeka etiketini cihazda arayan ve seçilen karelerin yapay zeka ihtimalini tahmin eden ücretsiz Türkçe araç.",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "TRY"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Bir videonun yapay zeka olduğu nasıl anlaşılır?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Önce videoyu ilk kimin paylaştığına ve başka güvenilir kaynaklarda olup olmadığına bakın. Sonra dosyadaki yapay zeka etiketini kontrol edin ve net karelerini analiz edin. Tek bir yöntem kesin sonuç vermez."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Videom bir yere yükleniyor mu?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hayır. Video telefonunuzda açılır ve karelere orada ayrılır. Derin analizi başlatırsanız yalnızca seçtiğiniz tek kare, analiz için Sightengine'e gönderilir. Biz saklamayız."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Yüzü değiştirilmiş (deepfake) videoyu bulur mu?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Her zaman değil. Analiz, baştan sona yapay zekayla üretilmiş görüntüleri tanımakta daha başarılıdır. Gerçek bir videoda yalnızca yüz ya da ses değiştirildiyse sonuç temiz çıkabilir."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Instagram veya TikTok bağlantısı yapıştırabilir miyim?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hayır, videonun telefonunuzda olması gerekir. Videoyu indiremiyorsanız ekran görüntüsü alıp fotoğraf analizini kullanabilirsiniz."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,900&family=Inter:wght@400;500;600&display=swap');
+  :root{--bg:#070b14;--bg-2:#0b111e;--panel:#101829;--panel-2:#0d1421;--line:#1e2a42;--line-soft:rgba(22,32,51,.32);
+    --paper:#e9eef7;--muted:#7e8eae;--cyan:#3fe0d0;--amber:#f2b34a;--coral:#f0685c;--r:16px;}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',system-ui,sans-serif;color:var(--paper);line-height:1.65;background:linear-gradient(180deg,var(--bg),var(--bg-2));min-height:100vh;overflow-x:hidden}
+  body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+    background-image:linear-gradient(var(--line-soft) 1px,transparent 1px),linear-gradient(90deg,var(--line-soft) 1px,transparent 1px);
+    background-size:54px 54px;-webkit-mask-image:radial-gradient(circle at 50% 25%,#000,transparent 75%);mask-image:radial-gradient(circle at 50% 25%,#000,transparent 75%);opacity:.5}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 22px;position:relative;z-index:1}
+  a{color:inherit}
+  nav{display:flex;justify-content:space-between;align-items:center;padding:24px 0}
+  .brand{display:flex;align-items:center;gap:11px;font-weight:600;text-decoration:none;color:var(--paper)}
+  .brand .logo{display:block;flex-shrink:0}
+  .nav-links{display:flex;gap:26px;font-size:14px}
+  .nav-links a{color:var(--muted);text-decoration:none;transition:color .2s}
+  .nav-links a:hover,.nav-links a[aria-current]{color:var(--paper)}
+  .nav-links a[aria-current]{border-bottom:1px solid var(--cyan)}
+  @media(max-width:640px){nav{flex-wrap:wrap;row-gap:12px}.nav-links{display:flex;width:100%;gap:18px;overflow-x:auto;white-space:nowrap;padding-bottom:4px;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}.nav-links::-webkit-scrollbar{display:none}}
+  h1,h2,h3{text-wrap:balance}
+
+  .hero{text-align:center;padding:clamp(28px,5vw,56px) 0 clamp(18px,2.5vw,30px)}
+  .tag{display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);border-radius:100px;padding:7px 16px;margin-bottom:22px}
+  .tag .pip{width:6px;height:6px;border-radius:50%;background:var(--amber);box-shadow:0 0 8px var(--amber)}
+  h1{font-family:'Fraunces',serif;font-weight:900;letter-spacing:-.025em;font-size:clamp(34px,6vw,60px);line-height:1.03;margin-bottom:16px;text-shadow:0 20px 48px rgba(0,0,0,.35)}
+  h1 em{font-style:normal;color:var(--amber)}
+  .hero p{color:var(--muted);font-size:clamp(15px,2vw,18px);max-width:600px;margin:0 auto}
+
+  .card{background:linear-gradient(180deg,var(--panel),var(--panel-2));border:1px solid var(--line);border-radius:var(--r);padding:clamp(18px,3vw,30px);
+    box-shadow:0 2px 4px rgba(0,0,0,.3),0 30px 60px -28px rgba(0,0,0,.75)}
+
+  /* yükleme alanı */
+  .drop{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;
+    min-height:220px;border:1.5px dashed #2a3a5c;border-radius:14px;background:var(--bg);cursor:pointer;padding:24px;transition:border-color .2s,background .2s}
+  .drop:hover,.drop.over{border-color:var(--cyan);background:#0a1220}
+  .drop:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+  .drop .ico{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:rgba(63,224,208,.08);border:1px solid rgba(63,224,208,.25)}
+  .drop strong{font-size:16px}
+  .drop span{font-size:13px;color:var(--muted)}
+  .drop input{position:absolute;inset:0;opacity:0;cursor:pointer}
+  .preview{display:none;grid-template-columns:minmax(0,300px) 1fr;gap:22px;align-items:start}
+  .preview.show{display:grid}
+  @media(max-width:700px){.preview.show{grid-template-columns:1fr}}
+  .thumb{border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#000;aspect-ratio:1/1;display:grid;place-items:center}
+  .thumb img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+  .file-meta{font-size:12.5px;color:var(--muted);margin-top:8px;word-break:break-all}
+  .change{margin-top:10px;font:inherit;font-size:13px;color:var(--cyan);background:none;border:none;cursor:pointer;padding:0;text-decoration:underline}
+
+  /* adımlar */
+  .step{border:1px solid var(--line);border-radius:14px;padding:18px 18px 16px;background:rgba(7,11,20,.55)}
+  .step + .step{margin-top:14px}
+  .step-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+  .step-title{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600}
+  .step-title b{color:var(--cyan);margin-right:6px}
+  .badge{font-size:11.5px;padding:4px 10px;border-radius:100px;border:1px solid var(--line);color:var(--muted);white-space:nowrap}
+  .verdict{font-family:'Fraunces',serif;font-size:22px;font-weight:600;line-height:1.25;margin-bottom:6px}
+  .verdict.ai{color:var(--coral)} .verdict.mid{color:var(--amber)} .verdict.ok{color:var(--cyan)} .verdict.none{color:var(--paper)}
+  .explain{font-size:14px;color:#c3cde0}
+  .facts{list-style:none;margin-top:10px;display:grid;gap:6px}
+  .facts li{font-size:13.5px;color:var(--muted);padding-left:18px;position:relative}
+  .facts li::before{content:"";position:absolute;left:2px;top:9px;width:6px;height:6px;border-radius:2px;background:var(--amber)}
+  .facts li b{color:var(--paper);font-weight:600}
+
+  .btn{font-family:inherit;font-weight:600;font-size:15px;border-radius:11px;padding:12px 22px;cursor:pointer;border:1px solid transparent;transition:transform .15s,box-shadow .2s,opacity .2s}
+  .btn-primary{background:var(--cyan);color:#042622}
+  .btn-primary:hover:not(:disabled){transform:translateY(-2px);box-shadow:0 14px 30px -12px var(--cyan)}
+  .btn:disabled{opacity:.45;cursor:not-allowed}
+  .deep-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:12px}
+  .quota{font-size:12.5px;color:var(--muted)}
+  .consent{font-size:12.5px;color:#7f8db0;margin-top:10px}
+  .consent a{color:var(--cyan)}
+
+  .meter{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center;margin-top:6px}
+  @media(max-width:520px){.meter{grid-template-columns:1fr;justify-items:center;text-align:center}}
+  .ring{width:120px;height:120px;position:relative}
+  .ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+  .ring .trk{fill:none;stroke:#16223a;stroke-width:10}
+  .ring .val{fill:none;stroke-width:10;stroke-linecap:round;transition:stroke-dashoffset 1.2s cubic-bezier(.16,1,.3,1)}
+  .ring .pct{position:absolute;inset:0;display:grid;place-items:center;font-family:'Fraunces',serif;font-weight:900;font-size:30px}
+  .gens{margin-top:10px;display:grid;gap:7px}
+  .gen{display:grid;grid-template-columns:150px 1fr 42px;gap:10px;align-items:center;font-size:13px;color:var(--muted)}
+  .gen .bar{height:6px;background:var(--line);border-radius:3px;overflow:hidden}
+  .gen .bar i{display:block;height:100%;background:var(--amber);border-radius:3px}
+  .err{color:var(--coral);font-size:14px;margin-top:10px}
+  .spin{display:inline-block;width:14px;height:14px;border:2px solid rgba(4,38,34,.3);border-top-color:#042622;border-radius:50%;animation:sp .8s linear infinite;vertical-align:-2px;margin-right:8px}
+  @keyframes sp{to{transform:rotate(360deg)}}
+
+  .disclaimer{margin-top:18px;padding:14px 16px;background:rgba(242,179,74,.06);border:1px solid rgba(242,179,74,.22);border-radius:11px;font-size:13px;color:#e8d2a4;line-height:1.6}
+  .disclaimer strong{color:var(--amber)}
+
+  section{padding:clamp(40px,6vw,72px) 0}
+  .sec-head{text-align:center;max-width:620px;margin:0 auto clamp(28px,4vw,44px)}
+  .eyebrow{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan);font-weight:600;margin-bottom:12px}
+  .sec-head h2{font-family:'Fraunces',serif;font-weight:600;font-size:clamp(24px,3.6vw,36px);line-height:1.12;letter-spacing:-.02em;margin-bottom:10px}
+  .sec-head p{color:var(--muted)}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media(max-width:720px){.two{grid-template-columns:1fr}}
+  .info{background:linear-gradient(180deg,var(--panel),var(--panel-2));border:1px solid var(--line);border-radius:var(--r);padding:22px 24px}
+  .info .k{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;margin-bottom:10px}
+  .info h3{font-size:17px;margin-bottom:8px}
+  .info p{color:var(--muted);font-size:14.5px}
+  .limits{list-style:none;display:grid;gap:12px;max-width:760px;margin:0 auto}
+  .limits li{display:flex;gap:12px;color:var(--muted);font-size:15px}
+  .limits li b{color:var(--paper)}
+  .limits .chk{flex-shrink:0;width:20px;height:20px;border-radius:6px;background:rgba(63,224,208,.12);border:1px solid var(--cyan);display:grid;place-items:center;color:var(--cyan);font-size:12px;margin-top:2px}
+  .faq{max-width:760px;margin:0 auto;display:grid;gap:12px}
+  .faq-item{background:linear-gradient(180deg,var(--panel),var(--panel-2));border:1px solid var(--line);border-radius:var(--r);padding:20px 22px}
+  .faq-item h3{font-size:16.5px;margin-bottom:8px}
+  .faq-item p{color:var(--muted);font-size:14.5px}
+
+  footer{border-top:1px solid var(--line);padding:34px 0;text-align:center;color:var(--muted);font-size:13px}
+  footer .brand{justify-content:center;margin-bottom:12px}
+  .foot-links{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;margin-bottom:14px}
+  .foot-links a{color:var(--muted);text-decoration:none}
+  .foot-links a:hover{color:var(--cyan)}
+  footer .fine{max-width:520px;margin:0 auto;font-size:12px}
+  @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+  [hidden]{display:none!important}
+  .stage{border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#000;display:grid;place-items:center;min-height:200px}
+  .stage canvas{display:block;max-width:100%;max-height:56vh}
+  .strip{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-top:10px}
+  .fr{position:relative;padding:0;border:2px solid transparent;border-radius:9px;overflow:hidden;background:#000;cursor:pointer;aspect-ratio:1/1}
+  .fr canvas{width:100%;height:100%;object-fit:cover;display:block}
+  .fr[aria-pressed=true]{border-color:var(--cyan)}
+  .fr:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+  .fr b{position:absolute;left:0;right:0;bottom:0;font-size:12px;padding:2px;background:rgba(7,11,20,.88)}
+  .seek{display:flex;align-items:center;gap:12px;margin-top:12px;font-size:13px;color:var(--muted)}
+  .seek input{flex:1;height:32px;accent-color:var(--cyan)}
+  .work{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;align-items:start}
+  @media(max-width:760px){.work{grid-template-columns:minmax(0,1fr)}}
+  .pick{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:760px;margin:0 auto}
+  @media(max-width:480px){.pick{grid-template-columns:1fr}}
+  .pick button{font:inherit;font-weight:600;text-align:left;color:var(--paper);background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;cursor:pointer}
+  .pick button[aria-pressed=true]{border-color:var(--amber);background:#1b1a1f}
+  .pick button:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+  .plan{max-width:760px;margin:16px auto 0}
+  .plan h3{font-family:'Fraunces',serif;font-size:22px;margin-bottom:12px}
+  .plan ol{padding-left:22px;display:grid;gap:10px;color:#c3cde0;font-size:15.5px}
+  .plan li b{color:var(--paper)}
+  .plan a{color:var(--cyan)}
+  .plan .note{margin-top:14px;font-size:14px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <a class="brand" href="index.html"><svg class="logo" width="28" height="28" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="lzg" x1="6" y1="20" x2="34" y2="20" gradientUnits="userSpaceOnUse"><stop stop-color="#3fe0d0"/><stop offset="1" stop-color="#f2b34a"/></linearGradient></defs><path d="M6 24 C 10 24, 11 14, 15 14 S 20 26, 24 26 S 28 17, 31 20" stroke="url(#lzg)" stroke-width="2.6" stroke-linecap="round" fill="none"/><circle cx="33.5" cy="20" r="3.4" fill="#f2b34a"/><circle cx="33.5" cy="20" r="6.2" stroke="#f2b34a" stroke-opacity="0.35" stroke-width="1.3" fill="none"/></svg> YapayZekaİzi</a>
+    <div class="nav-links">
+      <a href="video.html" aria-current="page">Video</a>
+      <a href="gorsel.html">Fotoğraf</a>
+      <a href="index.html">Metin</a>
+      <a href="#magdur">Başına geldiyse</a>
+      <a href="blog.html">Blog</a>
+      <a href="yasal.html">Yasal</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <h1>Bu video <em>yapay zeka</em> mı?</h1>
+    <p>Şüphelendiğiniz videoyu seçin. Telefonunuzda karelere ayıralım, yapay zeka izi var mı bakalım. Video hiçbir yere yüklenmez.</p>
+  </header>
+
+  <main class="card">
+    <div id="appNote" class="disclaimer" style="margin:0" hidden><strong>Uygulamada video seçimi henüz yok.</strong> Videonun net bir anında ekran görüntüsü alıp <a href="gorsel.html">fotoğraf analizinde</a> açabilirsiniz.</div>
+    <label class="drop" id="drop">
+      <input type="file" id="file" accept="video/*" aria-label="Video seç">
+      <span class="ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3fe0d0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="13" height="14" rx="3"/><path d="m16 10 5-3v10l-5-3"/></svg></span>
+      <strong>Video seçmek için dokunun</strong>
+      <span>En fazla 300 MB</span>
+    </label>
+    <p class="err" id="fileErr" role="alert" hidden></p>
+
+    <div class="work" id="work" hidden>
+      <div>
+        <div class="stage"><canvas id="big" width="16" height="9" role="img" aria-label="Seçilen kare"></canvas></div>
+        <div class="seek"><input type="range" id="seek" min="0" max="1" step="0.01" value="0" aria-label="Videoda gezin"><span id="time">0:00</span></div>
+        <div class="strip" id="strip" aria-label="Videodan kareler"></div>
+        <p class="file-meta" id="meta"></p>
+        <button class="change" id="change" type="button">Başka bir video seç</button>
+      </div>
+      <div>
+        <div class="step">
+          <div class="step-head"><span class="step-title">Etiket kontrolü</span><span class="badge">Cihazınızda</span></div>
+          <div class="verdict none" id="v1" aria-live="polite">Aranıyor…</div>
+          <p class="explain" id="e1"></p>
+        </div>
+        <div class="step">
+          <div class="step-head"><span class="step-title">Derin analiz</span><span class="badge">Seçili kare</span></div>
+          <div class="verdict none" id="v2" aria-live="polite">Net bir kare seçin</div>
+          <p class="explain" id="e2">Yüzün ya da nesnelerin bulanık olmadığı bir kare en sağlıklı sonucu verir. Birkaç farklı kareyi deneyin.</p>
+          <div class="deep-row"><button class="btn btn-primary" id="deepBtn" type="button" disabled>Bu kareyi analiz et</button><span class="quota" id="quota"></span></div>
+          <p class="err" id="deepErr" role="alert" hidden></p>
+          <p class="consent">Yalnızca seçtiğiniz kare, analiz için <a href="https://sightengine.com" target="_blank" rel="noopener">Sightengine</a>'e gönderilir. Biz saklamayız. <a href="yasal.html#gorsel">Gizlilik</a>. Mahrem görüntüleri göndermeyin.</p>
+        </div>
+        <div class="disclaimer"><strong>Sonuç tahmindir.</strong> Gerçek bir videoda yalnızca yüz veya ses değiştirildiyse burada temiz çıkabilir. Sesi incelemiyoruz.</div>
+      </div>
+    </div>
+  </main>
+
+  <section id="magdur">
+    <div class="sec-head"><h2>Bu video neden önünüze geldi?</h2><p>Durumunuzu seçin, ne yapacağınızı sırayla görün.</p></div>
+    <div class="pick" id="pick">
+      <button type="button" data-p="santaj" aria-pressed="false">Benim sahte görüntümle tehdit ediyorlar</button>
+      <button type="button" data-p="para" aria-pressed="false">Yatırım veya para istiyor</button>
+      <button type="button" data-p="tanidik" aria-pressed="false">Tanıdığım biri görüntülü arayıp yardım istiyor</button>
+      <button type="button" data-p="haber" aria-pressed="false">Haber gibi, paylaşmadan önce bakıyorum</button>
+    </div>
+    <div class="plan card" id="p-santaj" hidden>
+      <h3>Suçlu siz değilsiniz. Yalnız kalmayın.</h3>
+      <ol>
+        <li><b>Para veya yeni görüntü göndermeyin.</b> Ödeme yapmak tehdidin biteceğini garanti etmez.</li>
+        <li><b>Güvendiğiniz birine hemen anlatın.</b> Bu yükü tek başınıza taşımayın.</li>
+        <li><b>Mesajları silmeyin.</b> Yazışmaların, numaranın, hesap adının ve bağlantının tarih görünen ekran görüntüsünü alın.</li>
+        <li><b>Polise ya da Cumhuriyet başsavcılığına başvurun.</b> Görüntünün sahte olduğunu ve rızanız dışında üretildiğini söyleyin. Acil tehlikede 112'yi arayın.</li>
+        <li><b>Hesabı platforma şikayet edin,</b> kanıtları aldıktan sonra engelleyin. Görüntüyü başkasına iletmeyin.</li>
+        <li><b>Mahrem görüntü varsa</b> <a href="https://stopncii.org" target="_blank" rel="noopener">StopNCII.org</a> yayılmasını zorlaştırmaya yardım eder. Görüntünün kendisi yüklenmez. 18 yaşından küçükler için <a href="https://takeitdown.ncmec.org" target="_blank" rel="noopener">Take It Down</a> var.</li>
+      </ol>
+      <p class="note">Kendinizi çok kötü hissediyor ya da kendinize zarar vermeyi düşünüyorsanız hemen 112'yi arayın ve yanınıza birini çağırın.</p>
+    </div>
+    <div class="plan card" id="p-para" hidden>
+      <h3>Ünlü biri de söylese para göndermeyin</h3>
+      <ol>
+        <li><b>Videodaki bağlantıya dokunmayın.</b> Kurumun sitesini adresini kendiniz yazarak açın.</li>
+        <li><b>"Garantili kazanç" ve "son saatler" sözü görürseniz durun.</b> Acele ettirmek en yaygın dolandırıcılık yöntemlerindendir.</li>
+        <li><b>Kart bilgisi, SMS kodu ve uzaktan erişim izni vermeyin.</b></li>
+      </ol>
+      <h3 style="margin-top:22px">Para gönderdiyseniz</h3>
+      <ol>
+        <li><b>Bankanızı hemen arayın.</b> Kartın arkasındaki ya da resmi uygulamadaki numarayı kullanın. İşlemi bildirin, hesabı ve kartı kapattırın.</li>
+        <li><b>Dekontu, yazışmaları ve bağlantıyı saklayın.</b></li>
+        <li><b>Polise ya da savcılığa şikayette bulunun.</b> Banka bildirimi şikayetin yerine geçmez.</li>
+        <li><b>"Paranı kurtarırım" diyenlere inanmayın.</b> Çoğu zaman ikinci bir tuzaktır.</li>
+      </ol>
+    </div>
+    <div class="plan card" id="p-tanidik" hidden>
+      <h3>Kapatın, bildiğiniz numaradan siz arayın</h3>
+      <ol>
+        <li><b>Görüntü ve ses taklit edilebilir.</b> Tanıdık gelmesi yetmez.</li>
+        <li><b>Rehberinizdeki numarayı siz arayın.</b> Ulaşamazsanız yakınındaki birini arayın.</li>
+        <li><b>Sadece ikinizin bildiği bir şey sorun.</b> Sosyal medyada bulunabilecek bir bilgi olmasın.</li>
+        <li><b>Ailece bir parola belirleyin.</b> Acil para istenirse önce parola sorulur. Parolayı mesajla göndermeyin, yüz yüze söyleyin.</li>
+      </ol>
+    </div>
+    <div class="plan card" id="p-haber" hidden>
+      <h3>Paylaşmadan önce iki dakika</h3>
+      <ol>
+        <li><b>İlk kim paylaşmış, bulun.</b> Kaynağı belli olmayan video en büyük uyarıdır.</li>
+        <li><b>Başka kaynakta arayın.</b> Büyük bir olayın tek bir videosu olmaz, farklı açılar ve haberler bulunur.</li>
+        <li><b>Net bir karenin ekran görüntüsünü Google Lens'te aratın.</b> Eski ya da başka ülkeden bir görüntü olabilir.</li>
+        <li><b>Yazılara, ellere ve arka plana bakın.</b> Bozulan harfler, birbirine karışan nesneler ipucudur. Hata görmemeniz gerçek olduğunu göstermez.</li>
+        <li><b>Gemini uygulamasına da sorun.</b> Google araçlarıyla yapılan videolardaki görünmez SynthID işaretini kontrol edebilir. Diğer araçları kapsamaz.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="sss">
+    <div class="sec-head"><h2>Merak edilenler</h2></div>
+    <div class="faq">
+      <div class="faq-item"><h3>Bir videonun yapay zeka olduğu nasıl anlaşılır?</h3><p>Önce videoyu ilk kimin paylaştığına ve başka güvenilir kaynaklarda olup olmadığına bakın. Sonra dosyadaki yapay zeka etiketini kontrol edin ve net karelerini analiz edin. Tek bir yöntem kesin sonuç vermez.</p></div>
+      <div class="faq-item"><h3>Videom bir yere yükleniyor mu?</h3><p>Hayır. Video telefonunuzda açılır ve karelere orada ayrılır. Derin analizi başlatırsanız yalnızca seçtiğiniz tek kare, analiz için Sightengine'e gönderilir. Biz saklamayız.</p></div>
+      <div class="faq-item"><h3>Yüzü değiştirilmiş (deepfake) videoyu bulur mu?</h3><p>Her zaman değil. Analiz, baştan sona yapay zekayla üretilmiş görüntüleri tanımakta daha başarılıdır. Gerçek bir videoda yalnızca yüz ya da ses değiştirildiyse sonuç temiz çıkabilir.</p></div>
+      <div class="faq-item"><h3>Instagram veya TikTok bağlantısı yapıştırabilir miyim?</h3><p>Hayır, videonun telefonunuzda olması gerekir. Videoyu indiremiyorsanız ekran görüntüsü alıp fotoğraf analizini kullanabilirsiniz.</p></div>
+    </div>
+    <p class="quota" style="max-width:760px;margin:18px auto 0">Buradaki adımlar genel bilgidir, hukuki tavsiye değildir. Durumunuz için avukata ya da baronun adli yardım bürosuna danışabilirsiniz.</p>
+  </section>
+</div>
+
+<footer>
+  <div class="brand"><svg class="logo" width="28" height="28" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="lzg2" x1="6" y1="20" x2="34" y2="20" gradientUnits="userSpaceOnUse"><stop stop-color="#3fe0d0"/><stop offset="1" stop-color="#f2b34a"/></linearGradient></defs><path d="M6 24 C 10 24, 11 14, 15 14 S 20 26, 24 26 S 28 17, 31 20" stroke="url(#lzg2)" stroke-width="2.6" stroke-linecap="round" fill="none"/><circle cx="33.5" cy="20" r="3.4" fill="#f2b34a"/><circle cx="33.5" cy="20" r="6.2" stroke="#f2b34a" stroke-opacity="0.35" stroke-width="1.3" fill="none"/></svg> YapayZekaİzi</div>
+  <div class="foot-links">
+    <a href="gorsel.html">Fotoğraf analizi</a>
+    <a href="index.html">Metin analizi</a>
+    <a href="blog.html">Blog</a>
+    <a href="yasal.html#gizlilik">Gizlilik</a>
+    <a href="yasal.html#kvkk">KVKK</a>
+    <a href="yasal.html#sorumluluk">Sorumluluk Reddi</a>
+    <a href="mailto:dreamdosima08@gmail.com">İletişim</a>
+  </div>
+  <p class="fine">Sonuçlar tahmini sinyallerdir, kesin hüküm değildir. · dreamdosima08@gmail.com</p>
+</footer>
+
+<script>
+(function(){
+  const API="https://yapayzekaizi-gorsel.dreamdosima08.workers.dev";
+  const $=id=>document.getElementById(id);
+  const ISSUERS = [
+    [/OpenAI|ChatGPT|DALL[·\-· ]?E|gpt-image|GPT-4o/i, 'OpenAI (ChatGPT / DALL·E)'],
+    [/Adobe Firefly|Firefly/i, 'Adobe Firefly'],
+    [/Anthropic|Claude/, 'Anthropic (Claude)'],
+    [/Imagen|Gemini|Nano Banana|SynthID/i, 'Google (Gemini / Imagen)'],
+    [/Bing Image Creator|Microsoft Designer|Microsoft Copilot|Azure OpenAI/i, 'Microsoft (Copilot / Designer)'],
+    [/Meta AI|Imagine with Meta/i, 'Meta AI'],
+    [/Midjourney/i, 'Midjourney'],
+    [/Leonardo\.Ai/i, 'Leonardo.Ai'],
+    [/Ideogram/i, 'Ideogram'],
+    [/FLUX\.1|black-forest-labs/, 'Flux'],
+    [/Stable Diffusion|SDXL|stability\.ai|AUTOMATIC1111|InvokeAI|NovelAI/i, 'Stable Diffusion'],
+  ];
+
+
+  if (/YapayZekaIziApp/.test(navigator.userAgent)) { $('appNote').hidden=false; $('drop').hidden=true; }
+
+  const vid=document.createElement('video'); vid.muted=true; vid.playsInline=true; vid.preload='auto';
+  const big=$('big'), seek=$('seek');
+  let frames=[], sel=-1, run=0, busy=false, url=null, canDeep=true;
+
+  const wait=(el,ev,ms)=>new Promise((ok,no)=>{
+    const t=setTimeout(()=>{off();no(new Error('zaman'));},ms);
+    const y=()=>{off();ok();}, n=()=>{off();no(new Error('acilmadi'));};
+    const off=()=>{clearTimeout(t);el.removeEventListener(ev,y);el.removeEventListener('error',n);};
+    el.addEventListener(ev,y); el.addEventListener('error',n);
+  });
+  // Aramalar sırayla yapılır; iki arama aynı anda çalışıp yanlış kareyi çizmesin.
+  let chain=Promise.resolve();
+  function grab(t){
+    const p=chain.then(async()=>{
+      if (Math.abs(vid.currentTime-t)>0.001) { const w=wait(vid,'seeked',8000); vid.currentTime=t; await w; }
+      const k=Math.min(1,1280/Math.max(vid.videoWidth,vid.videoHeight));
+      const c=document.createElement('canvas'); c.width=Math.round(vid.videoWidth*k); c.height=Math.round(vid.videoHeight*k);
+      c.getContext('2d').drawImage(vid,0,0,c.width,c.height); return c;
+    });
+    chain=p.catch(()=>{}); return p;
+  }
+  const fmt=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
+  function fail(m){ $('work').hidden=true; $('drop').hidden=false; $('fileErr').textContent=m; $('fileErr').hidden=false; }
+
+  $('file').addEventListener('change',e=>{ if(e.target.files[0]) open(e.target.files[0]); e.target.value=''; });
+  $('change').addEventListener('click',()=>$('file').click());
+  ['dragenter','dragover'].forEach(x=>$('drop').addEventListener(x,e=>{e.preventDefault();$('drop').classList.add('over');}));
+  ['dragleave','drop'].forEach(x=>$('drop').addEventListener(x,e=>{e.preventDefault();$('drop').classList.remove('over');}));
+  $('drop').addEventListener('drop',e=>{ if(e.dataTransfer.files[0]) open(e.dataTransfer.files[0]); });
+
+  async function open(file){
+    $('fileErr').hidden=true;
+    if (file.type && !file.type.startsWith('video/')) return fail('Bu bir video dosyası değil. Fotoğraf için fotoğraf analizini kullanın.');
+    if (file.size>300*1048576) return fail('Video çok büyük (en fazla 300 MB). Kısa bir bölümünü kesip deneyin.');
+    const my=++run; frames=[]; sel=-1; $('strip').innerHTML=''; $('deepErr').hidden=true; sync();
+    $('v2').className='verdict none'; $('v2').textContent='Kareler hazırlanıyor…';
+    $('drop').hidden=true; $('work').hidden=false;
+    $('meta').textContent=(file.name||'Video')+' · '+(file.size/1048576).toFixed(1).replace('.',',')+' MB';
+    label(file,my);
+    try {
+      if (url) URL.revokeObjectURL(url);
+      url=URL.createObjectURL(file); const w=wait(vid,'loadeddata',20000); vid.src=url; vid.load(); await w;
+      if (my!==run) return;
+      if (!vid.videoWidth) throw new Error('goruntu yok');
+      const d=isFinite(vid.duration)?vid.duration:1; seek.max=Math.max(0.01,d-0.05);
+      for (let i=0;i<6;i++){ const t=d*(i+0.5)/6, c=await grab(t); if(my!==run) return; add(c,t); if(i===0) choose(0); }
+      $('v2').textContent='Net bir kare seçin'; quota();
+    } catch(e) { if (my===run) { run++; fail('Bu video tarayıcınızda açılamadı. Videoyu oynatıp ekran görüntüsü alın ve fotoğraf analizinde deneyin.'); } }
+  }
+  function add(c,t){
+    const b=document.createElement('button'); b.type='button'; b.className='fr'; b.setAttribute('aria-label',fmt(t)+' anındaki kare');
+    const s=document.createElement('canvas'), k=200/Math.max(c.width,c.height); s.width=Math.max(1,c.width*k); s.height=Math.max(1,c.height*k); s.getContext('2d').drawImage(c,0,0,s.width,s.height);
+    b.appendChild(s); const f={c,t,b,p:null}; b.addEventListener('click',()=>choose(frames.indexOf(f))); frames.push(f); $('strip').appendChild(b);
+  }
+  function show(c,t){ big.width=c.width; big.height=c.height; big.getContext('2d').drawImage(c,0,0); $('time').textContent=fmt(t); }
+  function choose(i){ if(busy) return; sel=i; frames.forEach((f,k)=>f.b.setAttribute('aria-pressed',k===i)); if(frames[i]){ show(frames[i].c,frames[i].t); seek.value=frames[i].t; } sync(); }
+  // Kaydırıcı: bırakılan an şeride yeni kare olarak eklenir.
+  let own=null;
+  seek.addEventListener('input',()=>{ $('time').textContent=fmt(+seek.value); });
+  seek.addEventListener('change',async()=>{
+    if (busy) return; const my=run,t=+seek.value;
+    try { const c=await grab(t); if(my!==run||busy) return;
+      const last=frames[frames.length-1]; if (last && last===own && last.p===null) { last.b.remove(); frames.pop(); }
+      add(c,t); own=frames[frames.length-1]; choose(frames.length-1); } catch(e){}
+  });
+  function sync(){ const f=frames[sel]; $('deepBtn').disabled=busy||!canDeep||!f||f.p!==null; seek.disabled=busy;
+    if(!busy) $('deepBtn').textContent=f&&f.p!==null?'Bu kare incelendi':'Bu kareyi analiz et'; }
+
+  /* Etiket: dosya parça parça okunur, cihazdan çıkmaz */
+  async function label(file,my){
+    const v=$('v1'),e=$('e1'); v.className='verdict none'; v.textContent='Aranıyor…'; e.textContent='';
+    let c2pa=false,ai=null; const who=new Set(), N=8*1048576, dec=new TextDecoder('iso-8859-1');
+    try {
+      for (let o=0;o<file.size;o+=N){
+        const s=dec.decode(await file.slice(o,Math.min(file.size,o+N+65536)).arrayBuffer()); if(my!==run) return;
+        if (/c2pa\.(claim|actions|assertions|signature)|jumbc2pa/.test(s)) c2pa=true;
+        if (/compositeWithTrainedAlgorithmicMedia/.test(s)) ai=ai||'kismi'; else if (/trainedAlgorithmicMedia/.test(s)) ai='tam';
+        if (c2pa||ai) ISSUERS.forEach(([re,n])=>{ if(re.test(s)) who.add(n); });
+        await new Promise(r=>setTimeout(r));
+      }
+    } catch(x) { v.textContent='Etiket okunamadı'; e.textContent='Dosya okunurken sorun oluştu. Kareleri yine de analiz edebilirsiniz.'; return; }
+    const kim=who.size?' Adı geçen araç: '+[...who].join(', ')+'.':'';
+    if (ai==='tam'){ v.className='verdict ai'; v.textContent='Yapay zeka etiketi bulundu'; e.textContent='Dosyada yapay zeka ile üretildiğini belirten bir etiket var. Bu güçlü bir işarettir.'+kim; }
+    else if (ai){ v.className='verdict ai'; v.textContent='Yapay zeka ile düzenlenmiş'; e.textContent='Dosyadaki etiket, bir kısmının yapay zeka ile yapıldığını belirtiyor.'+kim; }
+    else if (c2pa){ v.className='verdict mid'; v.textContent='İçerik kimliği var'; e.textContent='Dosyada C2PA kimliği var ama yapay zeka belirtilmemiş. Bazı kameralar ve düzenleme programları da bunu ekler.'+kim; }
+    else { v.textContent='Etiket bulunamadı'; e.textContent='Bu, videonun gerçek olduğunu göstermez. WhatsApp ve sosyal medya etiketleri çoğunlukla siler.'; }
+  }
+
+  function setQuota(q){
+    if (q.userLeft===0){ canDeep=false; $('quota').textContent='Bugünkü 3 hakkınız doldu.'; }
+    else if (q.imagesLeftToday===0){ canDeep=false; $('quota').textContent='Sitenin bugünkü ücretsiz kotası doldu, yarın yenilenir.'; }
+    else { canDeep=true; $('quota').textContent=q.userLeft!=null?'Bugün '+q.userLeft+' hakkınız var.':''; }
+    sync();
+  }
+  async function quota(){ try { const d=await (await fetch(API)).json(); if(!d.configured){canDeep=false;$('quota').textContent='Derin analiz şu an kapalı.';sync();return;} setQuota(d.quota||{}); } catch(e){ $('quota').textContent=''; } }
+
+  $('deepBtn').addEventListener('click',async()=>{
+    const f=frames[sel], my=run; if(!f||busy) return;
+    busy=true; $('deepErr').hidden=true; sync(); $('deepBtn').innerHTML='<span class="spin"></span>Analiz ediliyor…';
+    try {
+      const blob=await new Promise(r=>f.c.toBlob(r,'image/jpeg',0.92));
+      const r=await fetch(API,{method:'POST',headers:{'Content-Type':'image/jpeg'},body:blob}), d=await r.json().catch(()=>({}));
+      if(!r.ok||!d.ok) throw new Error(d.error||'Analiz yapılamadı. Biraz sonra tekrar deneyin.');
+      if(my===run){ f.p=d.aiProbability; const b=document.createElement('b'); b.textContent='%'+f.p; b.style.color=f.p>=70?'var(--coral)':f.p>=30?'var(--amber)':'var(--cyan)'; f.b.appendChild(b); summary(); }
+      busy=false; setQuota(d.quota||{});
+    } catch(e){ busy=false; if(my===run){ $('deepErr').textContent=e instanceof TypeError?'Analiz servisine ulaşılamadı. İnternetinizi kontrol edip tekrar deneyin.':e.message; $('deepErr').hidden=false; } }
+    sync();
+  });
+  function summary(){
+    const p=frames.filter(f=>f.p!==null).map(f=>f.p), n=p.length, hi=Math.max(...p), lo=Math.min(...p), v=$('v2'), e=$('e2');
+    const say=n===1?'İncelenen kare: %'+p[0]+'.':n+' kare incelendi: %'+lo+' ile %'+hi+' arası.';
+    if (lo>=70){ v.className='verdict ai'; v.textContent='Yapay zeka ihtimali yüksek'; e.textContent=say+' Yine de bu bir tahmindir.'; }
+    else if (hi<30){ v.className='verdict ok'; v.textContent='Belirgin yapay zeka izi yok'; e.textContent=say+' Bu, videonun gerçek olduğunu kanıtlamaz. Yüz veya ses değiştirilmiş olabilir.'; }
+    else { v.className='verdict mid'; v.textContent=n>1&&hi-lo>=40?'Kareler farklı sonuç verdi':'Belirsiz'; e.textContent=say+' Sıkıştırma ve düzenleme sonucu etkiler. Daha net bir kare deneyin, kaynağını da araştırın.'; }
+  }
+
+  $('pick').addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b) return;
+    [...$('pick').children].forEach(x=>{ const on=x===b; x.setAttribute('aria-pressed',on); $('p-'+x.dataset.p).hidden=!on; });
+    $('p-'+b.dataset.p).scrollIntoView({behavior:'smooth',block:'nearest'}); });
+})();
+</script>
+</body>
+</html>

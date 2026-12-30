@@ -151,6 +151,11 @@
   .tag .pip{width:6px;height:6px;border-radius:50%;background:var(--cyan);box-shadow:0 0 8px var(--cyan)}
   h1{font-family:'Fraunces',serif;font-weight:900;letter-spacing:-.025em;font-size:clamp(36px,6.2vw,64px);line-height:1.02;margin-bottom:18px;}
   h1 em{font-style:normal;font-weight:900;color:var(--amber);}
+  .doors{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:560px;margin:0 auto 28px}
+  .doors a{display:block;text-decoration:none;color:var(--paper);background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 8px;transition:border-color .2s}
+  .doors a:hover,.doors a:focus-visible{border-color:var(--amber)}
+  .doors b{display:block;font-size:17px;color:var(--amber)}
+  .doors span{font-size:12.5px;color:var(--muted)}
   .img-promo{display:inline-flex;align-items:center;gap:8px;margin-bottom:22px;font-size:14px;color:var(--muted);text-decoration:none;border:1px solid var(--line);border-radius:100px;padding:7px 16px;transition:border-color .2s,color .2s}
   .img-promo:hover{border-color:var(--amber);color:var(--paper)}
   .img-promo b{color:var(--amber);font-weight:600}
@@ -317,6 +322,7 @@
     <div class="brand"><svg class="logo" width="28" height="28" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="lz1" x1="6" y1="20" x2="34" y2="20" gradientUnits="userSpaceOnUse"><stop stop-color="#3fe0d0"/><stop offset="1" stop-color="#f2b34a"/></linearGradient></defs><path d="M6 24 C 10 24, 11 14, 15 14 S 20 26, 24 26 S 28 17, 31 20" stroke="url(#lz1)" stroke-width="2.6" stroke-linecap="round" fill="none"/><circle cx="33.5" cy="20" r="3.4" fill="#f2b34a"/><circle cx="33.5" cy="20" r="6.2" stroke="#f2b34a" stroke-opacity="0.35" stroke-width="1.3" fill="none"/></svg> YapayZekaİzi</div>
     <div class="nav-links">
       <a href="#analyzer">Analiz</a>
+      <a href="video.html">Video analizi</a>
       <a href="gorsel.html">Görsel analizi</a>
       <a href="#how">Nasıl çalışır</a>
       <a href="#signals">Sinyaller</a>
@@ -328,7 +334,11 @@
   </nav>
 
   <header class="hero">
-    <a class="img-promo" href="gorsel.html"><span class="ip-dot"></span> Yeni: <b>Fotoğraf yapay zeka mı?</b> Görsel analizini deneyin →</a>
+    <div class="doors">
+      <a href="video.html"><b>Video</b><span>Yapay zeka mı?</span></a>
+      <a href="gorsel.html"><b>Fotoğraf</b><span>Yapay zeka mı?</span></a>
+      <a href="#analyzer"><b>Metin</b><span>Ödev, yazı</span></a>
+    </div>
     <h1>Bir metinde ne kadar<br><em>yapay zeka etkisi</em> var?</h1>
     <p>Ödev, tez, makale veya blog yazısı — herhangi bir Türkçe metni yapıştırın, yapay zeka etkisini ölçelim. Ücretsiz, kayıtsız ve dürüst. Kesin hüküm vermeyiz; açıklanabilir bir tahmin sunarız.</p>
   </header>
@@ -461,6 +471,7 @@
   <footer>
     <div class="brand"><svg class="logo" width="28" height="28" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="lz2" x1="6" y1="20" x2="34" y2="20" gradientUnits="userSpaceOnUse"><stop stop-color="#3fe0d0"/><stop offset="1" stop-color="#f2b34a"/></linearGradient></defs><path d="M6 24 C 10 24, 11 14, 15 14 S 20 26, 24 26 S 28 17, 31 20" stroke="url(#lz2)" stroke-width="2.6" stroke-linecap="round" fill="none"/><circle cx="33.5" cy="20" r="3.4" fill="#f2b34a"/><circle cx="33.5" cy="20" r="6.2" stroke="#f2b34a" stroke-opacity="0.35" stroke-width="1.3" fill="none"/></svg> YapayZekaİzi</div>
     <div class="foot-links">
+      <a href="video.html">Video analizi</a>
       <a href="gorsel.html">Görsel analizi</a>
       <a href="blog.html">Blog</a>
       <a href="yasal.html#gizlilik">Gizlilik</a>
